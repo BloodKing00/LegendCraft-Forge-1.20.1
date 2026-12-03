@@ -12,6 +12,6 @@
     {"id": "LC-embeddium", "file": "LC-embeddium.jar","version": "1.0.0", "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f", "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"},
     {"id": "LC-oculus",   "file": "LC-oculus.jar",    "version": "1.0.0", "sha1": "984f774e71790deaec674c7587bd24e0711871b2", "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"},
     {"id": "LC-rubidium", "file": "LC-rubidium.jar",  "version": "1.0.0", "sha1": "bb422d5626bf69841e444a3e545c8e71b6928cf8", "sha256": "32c28582040dfab4e167542bf319107296e9eff3cb17f4f576eba036f2d256da"},
-    {"id": "LC-Launcher", "file": "LC-Launcher.jar",  "version": "1.0.8", "sha1": "18a529b18fb7f80072e9caa8c38868607e98ae26", "sha256": "0171bb4813191a55a63f7020688a0d623c9a8fa25f7beef30c87e3d577271cbc"}
+    {"id": "LC-Launcher", "file": "LC-Launcher.jar",  "version": "1.0.8", "sha1": "cd2b5e702441355aab71d2065d5a027312fc1e64", "sha256": "6998693c5a6fee49134a6924261f41ba8d048bcf7b8feda71bdb687008b75c3a"}
   ]
 }
